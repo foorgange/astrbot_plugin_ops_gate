@@ -1,0 +1,23 @@
+name: astrbot_plugin_ops_gate
+display_name: Agent Ops Gate
+short_desc: 只让管理员真实消息回合保留执行工具，并给群聊上下文降权
+version: 1.0.0
+author: foorgange
+repo: https://github.com/foorgange/astrbot_plugin_ops_gate
+category: utility
+desc: >
+  Agent Ops Gate 给 AstrBot 的 Agent Computer Use 加上一道按消息来源生效的权限边界。
+  只有管理员本人发出的真实消息回合才会拿到 shell、Python、文件与子代理等执行工具，
+  普通用户消息以及定时任务、后台任务、插件唤醒产生的回合都不会向模型提供这些工具；
+  管理员回合的群聊自动上下文也会被改写为明确的背景资料，并附加内容安全规则，
+  降低群聊旧消息、引用或玩笑被模型当成指令执行的风险。插件不修改 AstrBot 本体与会话历史，各项行为都可以单独开关。
+
+tags:
+  - 安全
+  - 权限
+  - 管理员
+  - agent
+  - computer-use
+  - prompt-injection
+  - security
+  - permissions

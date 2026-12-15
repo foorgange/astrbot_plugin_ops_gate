@@ -1,0 +1,36 @@
+{
+  "gate_member_tools": {
+    "description": "非管理员回合禁用执行与子代理工具",
+    "type": "bool",
+    "default": true,
+    "hint": "开启后，普通用户消息回合不会向模型提供 shell/Python/文件/子代理等工具。若你允许普通用户使用第三方沙箱执行，请关闭。",
+    "obvious_hint": true
+  },
+  "gate_wakeup_tools": {
+    "description": "系统唤醒回合禁用执行与子代理工具",
+    "type": "bool",
+    "default": true,
+    "hint": "定时任务、后台任务、插件等系统唤醒的回合即使权限解析为管理员，也不向模型提供执行工具，避免经定时任务绕过。",
+    "obvious_hint": true
+  },
+  "wrap_admin_group_context": {
+    "description": "管理员回合群聊上下文降权",
+    "type": "bool",
+    "default": true,
+    "hint": "将管理员回合的内置群聊自动上下文块改写为显式的不可信背景资料块（内容保留），降低旧消息被模型当成指令的风险。",
+    "obvious_hint": true
+  },
+  "append_admin_security_rules": {
+    "description": "管理员回合附加安全规则",
+    "type": "bool",
+    "default": true,
+    "hint": "为管理员回合追加静态安全规则，约束模型只执行管理员本轮明确请求，其余内容只当资料。",
+    "obvious_hint": true
+  },
+  "extra_gated_tools": {
+    "description": "额外门控工具名",
+    "type": "list",
+    "default": [],
+    "hint": "需要同样从非管理员与系统唤醒回合移除的其它工具名（例如自定义执行工具、MCP 工具）。"
+  }
+}
