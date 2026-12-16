@@ -1,4 +1,4 @@
-# Agent Ops Gate
+<h1 align="center">Agent Ops Gate</h1>
 
 <p align="center">为 AstrBot Agent 的执行工具加上管理员边界，并给群聊上下文降权</p>
 
